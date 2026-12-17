@@ -1,7 +1,7 @@
 [project]
 name = "personal-chatbot"
 version = "0.1.0"
-description = "Add your description here"
+description = "Personal portfolio chatbot that answers questions about my education and career, built with FastAPI, RAG, ChromaDB and Google sign-in."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
