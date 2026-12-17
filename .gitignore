@@ -1,0 +1,26 @@
+
+
+*.pyc
+
+.idea/
+.DS_Store
+knowledge_base
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local databases and generated data
+chroma_db/
+*.sqlite3
+*.db
+
+# IDE
+.vscode/
